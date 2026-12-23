@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="macan" fetch="https://github.com/LineageOS-macan" />
+
+  <!-- Kernel -->
+  <include name="manifests/snippets/kernel-6.12.xml" />
+
+  <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850"
+           name="LineageOS/android_kernel_oneplus_sm8850"
+           remote="github"
+           revision="lineage-24.0" />
+
+  <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-devicetrees"
+           name="LineageOS/android_kernel_oneplus_sm8850-devicetrees"
+           remote="github"
+           revision="lineage-24.0" />
+
+  <project path="kernel/platform/kernel-6.12/vendor/oneplus/sm8850-modules"
+           name="LineageOS/android_kernel_oneplus_sm8850-modules"
+           remote="github"
+           revision="lineage-24.0" />
+
+  <!-- OnePlus device trees -->
+  <project path="device/oneplus/macanc"
+           name="android_device_oneplus_macanc"
+           remote="macan"
+           revision="lineage-24.0" />
+
+  <project path="device/oneplus/macan"
+           name="android_device_oneplus_macan"
+           remote="macan"
+           revision="lineage-24.0" />
+
+  <project path="device/oneplus/sm8850-common"
+           name="android_device_oneplus_sm8850-common"
+           remote="macan"
+           revision="lineage-24.0" />
+
+  <!-- OnePlus hardware -->
+  <project path="hardware/oplus"
+           name="LineageOS/android_hardware_oplus"
+           remote="github"
+           revision="lineage-24.0" />
+
+  <!-- OnePlus vendor -->
+  <project path="vendor/oneplus/macan"
+           name="proprietary_vendor_oneplus_macan"
+           remote="macan"
+           revision="lineage-24.0" />
+
+  <project path="vendor/oneplus/macanc"
+           name="proprietary_vendor_oneplus_macanc"
+           remote="macan"
+           revision="lineage-24.0" />
+
+  <project path="vendor/oneplus/sm8850-common"
+           name="proprietary_vendor_oneplus_sm8850-common"
+           remote="macan"
+           revision="lineage-24.0" />
+</manifest>
